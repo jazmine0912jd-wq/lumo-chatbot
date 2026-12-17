@@ -1,0 +1,34 @@
+{
+  "name": "lumo",
+  "version": "0.1.0",
+  "description": "Lumo - zentrales Sperr- und Limitregister (fiktive Demonstration)",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "tsx server/src/index.ts",
+    "build": "vite build --config web/vite.config.ts",
+    "start": "node --experimental-sqlite server/src/index.ts",
+    "seed": "tsx server/src/db/seed.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fastify/static": "^11.0.0",
+    "fastify": "^5.12.10",
+    "pino": "^10.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}
